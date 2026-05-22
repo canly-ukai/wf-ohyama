@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大山酒店 - トップ（ワイヤーフレーム）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Noto Sans JP', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+  <header class="bg-white border-b border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 py-4 relative flex items-center justify-between gap-4">
+      <h1 class="text-xl font-bold">大山酒店</h1>
+      <button id="navToggle" aria-expanded="false" aria-controls="siteNav" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:bg-slate-100 lg:hidden">
+        <span class="sr-only">メニューを開く</span>
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <nav id="siteNav" class="hidden absolute right-4 top-full z-20 mt-3 w-[calc(100%-2rem)] rounded-3xl bg-white p-4 shadow-2xl ring-1 ring-slate-200 text-sm font-medium lg:static lg:top-auto lg:right-auto lg:mt-0 lg:w-auto lg:shadow-none lg:ring-0 lg:flex lg:flex-row lg:items-center lg:gap-4">
+        <a href="index.html" class="block text-slate-900 hover:text-slate-900 lg:inline">トップ</a>
+        <a href="products.html" class="block text-slate-600 hover:text-slate-900 lg:inline">商品紹介</a>
+        <a href="access.html" class="block text-slate-600 hover:text-slate-900 lg:inline">アクセス／お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-slate-100">
+      <div class="mx-auto max-w-6xl px-4 py-20 text-center">
+        <p class="text-sm uppercase tracking-[0.32em] text-slate-500">日本酒専門店</p>
+        <h2 class="mt-6 text-4xl font-bold lg:text-6xl">自然と土地、人への感謝を込めた日本酒</h2>
+        <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-600 lg:text-lg">伝統を大切にしながら、繊細な香りと味わいを追求する大山酒店の世界観を伝えるトップページ。</p>
+        <a href="products.html" class="mt-10 inline-block rounded-full bg-slate-900 px-8 py-3 text-sm text-white shadow-sm hover:bg-slate-800">商品紹介を見る</a>
+      </div>
+      <div class="mx-auto max-w-6xl px-4 pb-20">
+        <div class="grid gap-4 overflow-hidden sm:grid-cols-3">
+          <div class="h-60 rounded-3xl bg-slate-300"></div>
+          <div class="h-60 rounded-3xl bg-slate-300"></div>
+          <div class="h-60 rounded-3xl bg-slate-300"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-20">
+      <div class="max-w-3xl">
+        <h3 class="text-3xl font-semibold">想い</h3>
+        <p class="mt-6 text-base leading-8 text-slate-600">私たちの酒造りは、自然と土地と人への感謝から始まります。伝統を尊びつつ、繊細な味わいを追求しています。</p>
+      </div>
+    </section>
+
+    <section class="bg-slate-100">
+      <div class="mx-auto max-w-6xl px-4 py-20">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <h3 class="text-3xl font-semibold">写真</h3>
+            <p class="mt-4 max-w-2xl text-slate-600">商品の印象や店舗の雰囲気が伝わる写真を複数並べます。</p>
+          </div>
+          <a href="#" class="inline-flex items-center rounded-full bg-slate-900 px-5 py-3 text-sm text-white hover:bg-slate-800">ギャラリーを見る</a>
+        </div>
+        <div class="mt-10 grid gap-4 sm:grid-cols-3">
+          <div class="h-52 rounded-3xl bg-slate-300"></div>
+          <div class="h-52 rounded-3xl bg-slate-300"></div>
+          <div class="h-52 rounded-3xl bg-slate-300"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-20">
+      <div class="rounded-3xl bg-white p-8 shadow-sm sm:p-12">
+        <h3 class="text-3xl font-semibold">お知らせ（Instagram）</h3>
+        <p class="mt-4 text-slate-600">Instagram埋め込みを配置し、最新のお知らせや投稿を見せます。</p>
+        <div class="mt-8 rounded-3xl border border-slate-200 bg-slate-50 p-8 text-center text-slate-500">Instagram埋め込み（差し替え必要）</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-10">
+    <div class="mx-auto max-w-6xl px-4 text-sm text-slate-500">© 大山酒店</div>
+  </footer>
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const siteNav = document.getElementById('siteNav');
+    navToggle?.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      siteNav.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
