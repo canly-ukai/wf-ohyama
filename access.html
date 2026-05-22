@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大山酒店 - アクセス／お問い合わせ（ワイヤーフレーム）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Noto Sans JP', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+  <header class="bg-white border-b border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 py-4 relative flex items-center justify-between gap-4">
+      <h1 class="text-xl font-bold">大山酒店</h1>
+      <button id="navToggle" aria-expanded="false" aria-controls="siteNav" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:bg-slate-100 lg:hidden">
+        <span class="sr-only">メニューを開く</span>
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <nav id="siteNav" class="hidden absolute right-4 top-full z-20 mt-3 w-[calc(100%-2rem)] rounded-3xl bg-white p-4 shadow-2xl ring-1 ring-slate-200 text-sm font-medium lg:static lg:top-auto lg:right-auto lg:mt-0 lg:w-auto lg:shadow-none lg:ring-0 lg:flex lg:flex-row lg:items-center lg:gap-4">
+        <a href="index.html" class="block text-slate-600 hover:text-slate-900 lg:inline">トップ</a>
+        <a href="products.html" class="block text-slate-600 hover:text-slate-900 lg:inline">商品紹介</a>
+        <a href="access.html" class="block text-slate-900 hover:text-slate-900 lg:inline">アクセス／お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-20">
+    <div class="max-w-3xl">
+      <h2 class="text-4xl font-bold">アクセス／お問い合わせ</h2>
+      <p class="mt-4 text-base leading-8 text-slate-600">店舗住所とお問い合わせ情報をわかりやすく提示し、来店や問い合わせの導線を整えます。</p>
+    </div>
+
+    <section class="mt-16 grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+      <div class="rounded-3xl bg-white p-8 shadow-sm">
+        <h3 class="text-2xl font-semibold">アクセス</h3>
+        <p class="mt-4 text-slate-600">Googleマップを埋め込み、店舗所在地と最寄り駅情報を伝えます。</p>
+        <div class="mt-8 h-80 rounded-3xl bg-slate-200"></div>
+      </div>
+      <div class="rounded-3xl bg-white p-8 shadow-sm">
+        <h3 class="text-2xl font-semibold">お問い合わせ</h3>
+        <dl class="mt-6 space-y-4 text-slate-600">
+          <div>
+            <dt class="font-semibold text-slate-900">電話</dt>
+            <dd>000-0000-0000</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-slate-900">FAX</dt>
+            <dd>000-0000-0001</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-slate-900">メール</dt>
+            <dd>info@example.com</dd>
+          </div>
+        </dl>
+        <div class="mt-8 rounded-3xl bg-slate-50 p-6 text-sm text-slate-500">Googleマップ埋め込みコードを差し替えてください。</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-10">
+    <div class="mx-auto max-w-6xl px-4 text-sm text-slate-500">© 大山酒店</div>
+  </footer>
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const siteNav = document.getElementById('siteNav');
+    navToggle?.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      siteNav.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
